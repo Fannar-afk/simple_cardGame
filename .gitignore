@@ -1,0 +1,55 @@
+# Cocos2d-x生成文件
+proj.win32/
+proj.ios_mac/
+proj.android/
+cocos2d/
+build/
+bin/
+obj/
+
+# IDE文件
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.db
+*.opendb
+
+# 编译文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.cache
+*.swp
+*~
+
+# OS文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 资源文件（如果很大，可以考虑不提交，或者使用Git LFS）
+# Resources/images/
+# Resources/sounds/
+
+
+
+
+
+
+
+
